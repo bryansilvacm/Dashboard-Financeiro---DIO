@@ -13,7 +13,7 @@ O desafio consistia em exportar dados refentes a vendas de uma empresa de um arq
 A exportação e carregamento dos dados foi realizada de uma sample fornecida pelo próprio Power BI.
 Foi realizada a transformação dos dados pelo Power Query, onde pôde-se fazer uma limpeza em células nulas, as definições dos tipos de dados transformando cada coluna no tipo adequado (texto, número inteiro, Hexadecimal, etc). Realizou-se também a averiguação da concistência e veracidade dos dados.
 
-O Dashboard foi criado pensando em um layout simples mas ao mesmo tempo moderno e intuitivo, optando pela objetividade das infomações. Os gráficos desenvolvidos ajudam a entender o contexto das vendas, a quantidade vendida, a receita de faturamento, o total vendido e faturado por produto, por país e porseguimento, sempre seguimentando e dando a opção de filtrar por datas, entre outras informações relevantes.
+O Dashboard foi criado pensando em um layout simples mas ao mesmo tempo moderno e intuitivo, optando pela objetividade das infomações. Os gráficos desenvolvidos ajudam a entender o contexto das vendas, a quantidade vendida, a receita de faturamento, o total vendido e faturado, sempre seguimentando e dando a opção de filtrar por datas, entre outras informações relevantes.
 
 Relatórios Desenvolvidos:
   * Soma de Vendas por Produto;
