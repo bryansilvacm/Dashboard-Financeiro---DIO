@@ -4,13 +4,12 @@ Desafio de Projeto "Analisando dados de um Dashboard de Vendas no Power BI" do b
 
 ---
 
-# Objetivos
-
+# Objetivos <img align="center" width="40" height="40" src="https://img.icons8.com/?size=100&id=tLMP7Jmge28H&format=png&color=000000"/>
 O desafio consistia em exportar dados refentes a vendas de uma empresa de um arquivo exceç, carrega-los no power BI, transformar, fazer uma análise discritiva das informações e criar relatórios para visualização e tomadas de decisão. O intuito desse desafio é explorar e aprimorar as técnicas de ETL.
 
 ---
 
-# Desenvolvimento
+# Desenvolvimento <img align="center" width="40" height="40" src="https://img.icons8.com/?size=100&id=jqexjjILFgDS&format=png&color=000000"/>
 A exportação e carregamento dos dados foi realizada de uma sample fornecida pelo próprio Power BI.
 Foi realizada a transformação dos dados pelo Power Query, onde pôde-se fazer uma limpeza em células nulas, as definições dos tipos de dados transformando cada coluna no tipo adequado (texto, número inteiro, Hexadecimal, etc). Realizou-se também a averiguação da concistência e veracidade dos dados.
 
