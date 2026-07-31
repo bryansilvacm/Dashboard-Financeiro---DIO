@@ -14,5 +14,18 @@ Foi realizada a transformação dos dados pelo Power Query, onde pôde-se fazer 
 O Dashboard foi criado pensando em um layout simples mas ao mesmo tempo moderno e intuitivo, pensando na objetividade das infomações. Os gráficos desenvolvidos ajudam a entender o contexto das vendas, a quantidade vendida, a receita de faturamento, o total vendido e faturado por produto, por país e porseguimento, entre outras informações relevantes.
 
 Relatórios Desenvolvidos:
-
-
+  *Soma de Vendas por Produto
+  *Média de Preços por produto
+  *Soma de vendas por produto, ano e semento
+  *Podendo filtrar por datas
+  
+  *Total vendas
+  *Total de unidades de produtos vendidos
+  *Soma de lucro por país
+  *Soma de llucro por Ano e Mês
+  *Soma de vendas por país
+  
+  *Soma de lucro por seguimento
+  *Soma de vendas por seguimento e país
+  *Soma de lucro por seguimento e país
+  
