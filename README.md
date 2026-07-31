@@ -12,25 +12,25 @@ Desafio de Projeto "Analisando dados de um Dashboard de Vendas no Power BI" do b
 ---
 
 # Objetivos <img align="center" width="40" height="40" src="https://img.icons8.com/?size=100&id=tLMP7Jmge28H&format=png&color=000000"/>
-O desafio consistia em exportar dados refentes a vendas de uma empresa de um arquivo exceç, carrega-los no power BI, transformar, fazer uma análise discritiva das informações e criar relatórios para visualização e tomadas de decisão. O intuito desse desafio é explorar e aprimorar as técnicas de ETL.
+O desafio consistia em exportar dados refentes a vendas de uma empresa de um arquivo excel, carregá-los no power BI, transformar, fazer uma análise discritiva das informações e criar relatórios para visualização e tomadas de decisão. O intuito desse desafio é explorar e aprimorar as técnicas de ETL.
 
 ---
 
 # Desenvolvimento <img align="center" width="40" height="40" src="https://img.icons8.com/?size=100&id=jqexjjILFgDS&format=png&color=000000"/>
-A exportação e carregamento dos dados foi realizada de uma sample fornecida pelo próprio Power BI.
-Foi realizada a transformação dos dados pelo Power Query, onde pôde-se fazer uma limpeza em células nulas, as definições dos tipos de dados transformando cada coluna no tipo adequado (texto, número inteiro, Hexadecimal, etc). Realizou-se também a averiguação da concistência e veracidade dos dados.
+A exportação e carregamento dos dados foram realizada por meio de uma sample fornecida pelo próprio Power BI.
+Foi realizada a transformação dos dados pelo Power Query, onde pôde-se fazer uma limpeza das células nulas, as definições dos tipos de dados transformando cada coluna no tipo adequado (texto, número inteiro, decimal, etc). Realizou-se também a averiguação da concistência e veracidade dos dados.
 
 O Dashboard foi criado pensando em um layout simples mas ao mesmo tempo moderno e intuitivo, optando pela objetividade das infomações. Os gráficos desenvolvidos ajudam a entender o contexto das vendas, a quantidade vendida, a receita de faturamento, o total vendido e faturado, sempre seguimentando e dando a opção de filtrar por datas, entre outras informações relevantes.
 
 Relatórios Desenvolvidos:
   * Soma de Vendas por Produto;
   * Média de Preços por produto;
-  * Soma de vendas por produto, ano e semento;
+  * Soma de vendas por produto, ano e seguimento;
   
   * Total vendas;
   * Total de unidades de produtos vendidos;
   * Soma de lucro por país;
-  * Soma de llucro por Ano e Mês;
+  * Soma de lucro por Ano e Mês;
   * Soma de vendas por país;
   
   * Soma de lucro por seguimento;
