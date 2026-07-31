@@ -42,8 +42,8 @@ Relatórios Desenvolvidos:
 
  # Tecnologias
   * <img align="center" width="40" height="40" src="https://img.icons8.com/?size=100&id=3sGOUDo9nJ4k&format=png&color=000000"/> Power BI 
-  * Power Query
-  * Excel
+  * <img align="center" width="40" height="40" src="https://img.icons8.com/?size=100&id=Za1x2aRSVKyW&format=png&color=000000"/> Power Query
+  * <img align="center" width="40" height="40" src="https://img.icons8.com/?size=100&id=117561&format=png&color=000000"/> Excel
 
 ---
 
