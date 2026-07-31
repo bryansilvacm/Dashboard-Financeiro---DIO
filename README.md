@@ -2,6 +2,13 @@
 
 Desafio de Projeto "Analisando dados de um Dashboard de Vendas no Power BI" do bootcamp realizado pela DIO.
 
+ ---
+<img width="330" height="200" alt="image" src="https://github.com/user-attachments/assets/80b6099b-509a-48aa-92b0-990de740cd10" />
+
+<img width="330" height="200" alt="image" src="https://github.com/user-attachments/assets/6ddd1fbb-90dc-4caf-bed6-8635cf5865c1" />
+
+<img width="330" height="200" alt="image" src="https://github.com/user-attachments/assets/c53f65da-9d70-4eb3-9c19-638686ab0cab" />
+
 ---
 
 # Objetivos <img align="center" width="40" height="40" src="https://img.icons8.com/?size=100&id=tLMP7Jmge28H&format=png&color=000000"/>
@@ -29,13 +36,6 @@ Relatórios Desenvolvidos:
   * Soma de lucro por seguimento;
   * Soma de vendas por seguimento e país;
   * Soma de lucro por seguimento e país;
-
- ---
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/80b6099b-509a-48aa-92b0-990de740cd10" />
-
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/6ddd1fbb-90dc-4caf-bed6-8635cf5865c1" />
-
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/c53f65da-9d70-4eb3-9c19-638686ab0cab" />
 
 ---
 
