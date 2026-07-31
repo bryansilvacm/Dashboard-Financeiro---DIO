@@ -47,5 +47,5 @@ Relatórios Desenvolvidos:
 ---
 
 # Arquivos
-<a href="PK">Financial_sample.xlsx</a>
-Dashboard_de_vendas.pbi
+* <a href="https://github.com/bryansilvacm/Dashboard-Financeiro---DIO/blob/main/Financial_sample.xlsx">Financial_sample.xlsx</a>
+* <a href="https://github.com/bryansilvacm/Dashboard-Financeiro---DIO/blob/main/Dashboard_de_vendas.pbix">Dashboard_de_vendas.pbi</a>
