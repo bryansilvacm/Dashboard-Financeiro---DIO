@@ -47,5 +47,5 @@ Relatórios Desenvolvidos:
 ---
 
 # Arquivos
-* Financial_sample.xlsx
-* Dashboard_de_vendas.pbix
+Financial_sample.xlsx
+Dashboard_de_vendas.pbix
